@@ -9,11 +9,11 @@ import microPythonV1HexUrl from "./microbit-micropython-v1.hex";
 import microPythonV2HexUrl from "./main/microbit-micropython-v2.hex";
 
 const v2Main = {
-  name: "MicroPython (micro:bit V2)",
+  name: "MicroPython with Jacdac (micro:bit V2)",
   url: microPythonV2HexUrl,
   boardId: microbitBoardId.V2,
-  version: "2.1.2",
-  web: "https://github.com/microbit-foundation/micropython-microbit-v2/releases/tag/v2.1.2",
+  version: "2.1.1-jacdac",
+  web: "https://github.com/devices-lab/micropython-microbit-v2/tree/jacdac",
 };
 
 export const microPythonConfig = {

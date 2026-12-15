@@ -72,6 +72,7 @@ export const apiDocs = async (
         // derived from typeshed with no docs.
         // Note: "audio" is covered under micro:bit.
         "gc",
+        "jacdac",
         "log",
         "machine",
         "math",

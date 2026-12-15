@@ -102,7 +102,7 @@
     "panda": "panda codegen",
     "panda:watch": "panda codegen --watch",
     "generate": "npm run panda && npm run i18n:compile && npm run stubs",
-    "stubs": "cp node_modules/@microbit/micropython-microbit-stubs/typeshed.*.json src/micropython/main/",
+    "stubs": "cp node_modules/@microbit/micropython-microbit-stubs/typeshed.*.json src/micropython/main/ && node bin/add-jacdac-stub.cjs",
     "postinstall": "npm run generate",
     "lint": "eslint . --max-warnings 0",
     "format": "prettier --write src",
